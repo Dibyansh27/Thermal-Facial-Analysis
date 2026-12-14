@@ -1,0 +1,17 @@
+*.xlsx
+*.csv
+*.png
+*.npy
+*.dat
+*.svm
+*.dll
+*_regions.json
+__pycache__/
+venv/
+.venv/
+models/
+canonical/
+thermal_output/
+sample_data/
+.env*
+
